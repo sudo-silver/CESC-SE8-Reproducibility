@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset or its analysis code, please cite it as below."
+type: dataset
+title: "Pan-cancer spatial ecotype SE8 in cervical cancer: analysis code and derived abundance data"
+version: 1.0.0
+doi: "10.5281/zenodo.25517940"
+repository-code: "https://github.com/sudo-silver/CESC-SE8-Reproducibility"
+authors:
+  - family-names: "Xiao"
+    given-names: "Hua"
+    affiliation: "Jinzhou Medical University"
+  - family-names: "Liu"
+    given-names: "Ying"
+    affiliation: "The Third Affiliated Hospital of Jinzhou Medical University"

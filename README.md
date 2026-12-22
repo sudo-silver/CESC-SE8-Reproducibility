@@ -81,3 +81,14 @@ See the summary and core script records in `reference/` and the final assembly s
 ## Data access and citation
 
 See `DATA_ACCESS.md` for source references. Use the source datasets and study identifiers in accordance with applicable data-use terms. Cite the manuscript, original data sources and the persistent identifier of this repository version.
+
+
+## Archive citation and licenses
+
+Version: 1.0.0
+
+Archive DOI: [10.5281/zenodo.25517940](https://doi.org/10.5281/zenodo.25517940).
+
+See `CITATION.cff` for citation metadata and `LICENSES.md` for the licensing scope.
+See `DATA_ACCESS.md` for external data and model references.
+
