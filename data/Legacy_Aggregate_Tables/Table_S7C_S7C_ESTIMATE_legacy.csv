@@ -1,0 +1,9 @@
+A. ESTIMATE score distributions,,,,,,,,,
+n_patients,StromalScore_min,StromalScore_median,StromalScore_max,ImmuneScore_min,ImmuneScore_median,ImmuneScore_max,ESTIMATEScore_min,ESTIMATEScore_median,ESTIMATEScore_max
+303,-2586.99246312417,-1043.91775284856,778.009946548294,-1645.62467874435,247.001931948526,3295.28987890494,-3717.90101056696,-733.247123765207,3744.0713104815
+,,,,,,,,,
+B. Correlations between SE8 and ESTIMATE components,,,,,,,,,
+n,SE8_vs_Stromal_Spearman,SE8_vs_Immune_Spearman,SE8_vs_ESTIMATE_Spearman,SE8_vs_Stromal_Pearson,SE8_vs_Immune_Pearson,SE8_vs_ESTIMATE_Pearson,,,
+290,0.0290635298053895,0.603128332740846,0.39457954110734,0.0199661460973425,0.632267505659459,0.42566502464841,,,
+,,,,,,,,,
+SE8 was strongly related to ImmuneScore but was essentially unrelated to StromalScore.,,,,,,,,,

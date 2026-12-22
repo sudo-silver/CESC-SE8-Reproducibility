@@ -1,0 +1,7 @@
+SE,Group 1,Group 2,Wilcoxon p-value,BH q-value
+SE2,Adenocarcinoma-rich,Keratin-high Squamous,0.00476,0.0143
+SE2,Adenocarcinoma-rich,Keratin-low Squamous,0.0299,0.0449
+SE2,Keratin-high Squamous,Keratin-low Squamous,0.43,0.43
+SE8,Adenocarcinoma-rich,Keratin-high Squamous,0.0365,0.0548
+SE8,Adenocarcinoma-rich,Keratin-low Squamous,0.000921,0.00276
+SE8,Keratin-high Squamous,Keratin-low Squamous,0.0616,0.0616

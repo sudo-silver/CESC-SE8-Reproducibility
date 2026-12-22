@@ -1,0 +1,16 @@
+Variable,Group,n,Analysis use
+hpv_group,HPV16,103,Included
+hpv_group,HPV18,27,Included
+hpv_group,HPV_negative,9,Excluded from formal comparison
+hpv_group,Other_non16_18_HPV,37,Included
+hpv_group,Unknown,115,Excluded from formal comparison
+hpv_integration,HPV_negative,9,Excluded from formal comparison
+hpv_integration,Integrated,140,Included
+hpv_integration,Non-integrated,27,Included
+hpv_integration,Unknown,115,Excluded from formal comparison
+histology_group,Adenocarcinoma,47,Included
+histology_group,Squamous,244,Included
+molecular_subtype,Adenocarcinoma-rich,41,Included
+molecular_subtype,Keratin-high Squamous,86,Included
+molecular_subtype,Keratin-low Squamous,49,Included
+molecular_subtype,Unknown,115,Excluded from formal comparison

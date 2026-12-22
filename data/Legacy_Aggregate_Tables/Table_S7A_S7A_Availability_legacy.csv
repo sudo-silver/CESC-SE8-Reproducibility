@@ -1,0 +1,9 @@
+A. Purity availability and distribution,,,,,,,
+n_purity_patients,CPE_available,ESTIMATE_available,LUMP_available,IHC_available,CPE_min,CPE_median,CPE_max
+308,303,304,256,308,0.2605,0.7806,1
+,,,,,,,
+B. Matching to the 291-patient clinical cohort,,,,,,,
+clinical_patients,purity_patients,matched_any_purity,CPE_matched,clinical_without_CPE,,,
+291,308,291,289,2,,,
+,,,,,,,
+CPE was available for 289 of 291 clinical patients.,,,,,,,

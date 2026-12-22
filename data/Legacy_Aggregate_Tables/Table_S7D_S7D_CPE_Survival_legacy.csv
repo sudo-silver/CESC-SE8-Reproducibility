@@ -1,0 +1,15 @@
+A. CPE-adjusted Cox model,,,,,,,,,,
+model,purity_measure,term,beta,standard_error,HR,CI_lower_95,CI_upper_95,p_value,n,events
+Same-sample model without purity,None,se_z,-0.483464186004504,0.148295779144465,0.616643519638011,0.46111003714154,0.824638805671528,0.00111359391455199,277,69
+CPE-adjusted model,CPE,se_z,-0.442686868846402,0.157284585976836,0.642308302341236,0.471913773813171,0.874227407949765,0.00488440930235413,277,69
+CPE-adjusted model,CPE,CPE_z,0.0997963203331194,0.12918996625342,1.10494584015388,0.857776793574419,1.42333683869643,0.439831768083204,277,69
+,,,,,,,,,,
+B. SE8 coefficient attenuation after CPE adjustment,,,,,,,,,,
+comparison,beta_before,beta_after,absolute_beta_attenuation_percentage,sign_preserved,,,,,,
+SE8 coefficient before versus after CPE adjustment,-0.483464186004504,-0.442686868846402,8.43440286551496,True,,,,,,
+,,,,,,,,,,
+C. Model comparison,,,,,,,,,,
+n,events,logLik_without_CPE,logLik_with_CPE,LRT_statistic,LRT_df,LRT_p,AIC_without_CPE,AIC_with_CPE,delta_AIC_without_minus_with,
+277,69,-320.103145606339,-319.800704593013,0.604882026651808,1,0.436721351037895,648.206291212677,649.601409186025,-1.39511797334819,
+,,,,,,,,,,
+The CPE-adjusted model did not improve fit relative to the same-sample model without CPE.,,,,,,,,,,

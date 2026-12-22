@@ -1,0 +1,7 @@
+E. Time-specific SE8 hazard ratios,,,,,,,,,,,,,,
+"Adjusted for age, stage and histology; model contains SE8 × log(time/1 year).",,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+time_years,time_days,n_at_risk,cumulative_events,HR,CI_lower_95,CI_upper_95,p_value,log_HR,SE_log_HR,time_interaction_beta,time_interaction_SE,time_interaction_p,model,covariates
+1,365.25,217,20,0.5097925322307367,0.358628308061288,0.7246734852671278,0.0001736286281366424,-0.6737514355767232,0.1794476249263413,0.3264486170383653,0.158730197189504,0.03972223558267102,Adjusted Cox model with SE8_z x log(time/1 year),age per 10 years + stage group + histology
+3,1095.75,85,55,0.7297078916977496,0.5261812384736505,1.011958557759636,0.0589257797665004,-0.3151109732796655,0.1668360165694043,0.3264486170383653,0.158730197189504,0.03972223558267102,Adjusted Cox model with SE8_z x log(time/1 year),age per 10 years + stage group + histology
+5,1826.25,41,61,0.8621270280455653,0.5649122737202333,1.315714044575303,0.4915548760272258,-0.1483526548534976,0.2156796799945322,0.3264486170383653,0.158730197189504,0.03972223558267102,Adjusted Cox model with SE8_z x log(time/1 year),age per 10 years + stage group + histology

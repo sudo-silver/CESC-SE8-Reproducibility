@@ -1,0 +1,49 @@
+C. Complete Cox results for SE1–SE9 across five models,,,,,,,,,,,,
+Screening analysis across all nine ecotypes and five model specifications.,,,,,,,,,,,,
+,,,,,,,,,,,,
+model,SE,n,events,term,estimate,conf.low,conf.high,statistic,p.value,formula,note,q_value
+M0_Univariable,SE1,291,72,se_z,1.064327723,0.852526605,1.328748563,0.550671084,0.581859171,"Surv(OS_months, OS_event) ~ se_z",NA,0.654591567
+M0_Univariable,SE2,291,72,se_z,1.318394034,1.063354701,1.634603043,2.519992495,0.011735734,"Surv(OS_months, OS_event) ~ se_z",NA,0.052810801
+M0_Univariable,SE3,291,72,se_z,0.89503956,0.713253817,1.123156714,-0.957294989,0.338418384,"Surv(OS_months, OS_event) ~ se_z",NA,0.435109351
+M0_Univariable,SE4,291,72,se_z,1.028482769,0.813496926,1.300283717,0.234735478,0.814414049,"Surv(OS_months, OS_event) ~ se_z",NA,0.814414049
+M0_Univariable,SE5,291,72,se_z,1.24202501,1.00496956,1.534997862,2.00584068,0.044873249,"Surv(OS_months, OS_event) ~ se_z",NA,0.134619747
+M0_Univariable,SE6,291,72,se_z,1.171748806,0.933516551,1.470777635,1.36672846,0.171710434,"Surv(OS_months, OS_event) ~ se_z",NA,0.257565651
+M0_Univariable,SE7,291,72,se_z,0.813146603,0.637286528,1.0375355,-1.663601734,0.096192045,"Surv(OS_months, OS_event) ~ se_z",NA,0.19568512
+M0_Univariable,SE8,291,72,se_z,0.622418484,0.47679132,0.812524793,-3.486621894,0.000489,"Surv(OS_months, OS_event) ~ se_z",NA,0.004402462
+M0_Univariable,SE9,291,72,se_z,1.194743553,0.96128246,1.484903986,1.604000441,0.108713955,"Surv(OS_months, OS_event) ~ se_z",NA,0.19568512
+M1_Age_stage,SE1,279,70,se_z,1.038400064,0.833487293,1.293690619,0.335976448,0.736888627,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model",NA,0.754802507
+M1_Age_stage,SE2,279,70,se_z,1.300335133,1.041147065,1.624046703,2.315483981,0.02058646,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model",NA,0.092639071
+M1_Age_stage,SE3,279,70,se_z,0.880793415,0.69736763,1.112464942,-1.065402185,0.286693968,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model",NA,0.368606531
+M1_Age_stage,SE4,279,70,se_z,1.037267251,0.824454376,1.305012602,0.312313202,0.754802507,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model",NA,0.754802507
+M1_Age_stage,SE5,279,70,se_z,1.255729441,1.01727523,1.550078468,2.119372623,0.034058989,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model",NA,0.102176966
+M1_Age_stage,SE6,279,70,se_z,1.209419009,0.949006684,1.541289818,1.536903881,0.124316849,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model",NA,0.27971291
+M1_Age_stage,SE7,279,70,se_z,0.838981729,0.657531031,1.070505128,-1.41201478,0.157945609,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model",NA,0.284302097
+M1_Age_stage,SE8,279,70,se_z,0.643025268,0.489466261,0.844759951,-3.171724875,0.001515365,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model",NA,0.013638285
+M1_Age_stage,SE9,279,70,se_z,1.151167856,0.921933097,1.437400867,1.242539352,0.214037631,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model",NA,0.321056446
+M2_Age_stage_histology,SE1,279,70,se_z,1.043750147,0.834819167,1.304970478,0.375742397,0.707108415,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group",NA,0.723171284
+M2_Age_stage_histology,SE2,279,70,se_z,1.302087738,1.040130656,1.630018756,2.303283861,0.021262877,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group",NA,0.095682947
+M2_Age_stage_histology,SE3,279,70,se_z,0.880910547,0.69534715,1.115994207,-1.050633043,0.293427159,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group",NA,0.37726349
+M2_Age_stage_histology,SE4,279,70,se_z,1.043001193,0.826252293,1.316609344,0.354223646,0.723171284,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group",NA,0.723171284
+M2_Age_stage_histology,SE5,279,70,se_z,1.255089588,1.016637097,1.549471171,2.11344664,0.034562558,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group",NA,0.103687673
+M2_Age_stage_histology,SE6,279,70,se_z,1.212698044,0.946720134,1.553401574,1.526556372,0.126871363,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group",NA,0.232211298
+M2_Age_stage_histology,SE7,279,70,se_z,0.823699875,0.641234009,1.05808718,-1.518032219,0.129006277,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group",NA,0.232211298
+M2_Age_stage_histology,SE8,279,70,se_z,0.605235737,0.453145013,0.808373229,-3.400660212,0.000672,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group",NA,0.0060501
+M2_Age_stage_histology,SE9,279,70,se_z,1.158532549,0.925764172,1.449826757,1.285910959,0.198474138,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group",NA,0.297711208
+M3_Age_stage_molecular_known,SE1,167,32,se_z,1.01173693,0.73500525,1.392658917,0.071570267,0.942943903,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      molecular_subtype",NA,0.942943903
+M3_Age_stage_molecular_known,SE2,167,32,se_z,1.100963181,0.764106165,1.586323971,0.516162167,0.605741152,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      molecular_subtype",NA,0.899431998
+M3_Age_stage_molecular_known,SE3,167,32,se_z,1.065453566,0.772136996,1.470194159,0.385916891,0.69955822,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      molecular_subtype",NA,0.899431998
+M3_Age_stage_molecular_known,SE4,167,32,se_z,1.214846852,0.888942967,1.660233479,1.221246216,0.221992811,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      molecular_subtype",NA,0.399587059
+M3_Age_stage_molecular_known,SE5,167,32,se_z,1.28205724,0.951915762,1.726697709,1.635576919,0.101928164,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      molecular_subtype",NA,0.22933837
+M3_Age_stage_molecular_known,SE6,167,32,se_z,1.044357601,0.715772076,1.523785062,0.22516491,0.821850986,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      molecular_subtype",NA,0.92458236
+M3_Age_stage_molecular_known,SE7,167,32,se_z,0.674436714,0.447391734,1.016703813,-1.880858176,0.059991214,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      molecular_subtype",NA,0.179973642
+M3_Age_stage_molecular_known,SE8,167,32,se_z,0.548423308,0.361198775,0.8326942,-2.819233938,0.004813842,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      molecular_subtype",NA,0.021662289
+M3_Age_stage_molecular_known,SE9,167,32,se_z,1.706530799,1.230028814,2.367625322,3.199289943,0.001377665,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      molecular_subtype",NA,0.012398989
+M4_Age_stage_histology_HPV_known,SE1,158,31,se_z,0.991520934,0.703471123,1.397518292,-0.048627262,0.961216344,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group + hpv_group",NA,0.961216344
+M4_Age_stage_histology_HPV_known,SE2,158,31,se_z,1.079940035,0.758165735,1.538279066,0.426087065,0.670044405,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group + hpv_group",NA,0.869264206
+M4_Age_stage_histology_HPV_known,SE3,158,31,se_z,1.048258508,0.76460722,1.43713775,0.292763035,0.769703285,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group + hpv_group",NA,0.869264206
+M4_Age_stage_histology_HPV_known,SE4,158,31,se_z,1.235157394,0.907143208,1.681778327,1.341120263,0.179881409,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group + hpv_group",NA,0.323786537
+M4_Age_stage_histology_HPV_known,SE5,158,31,se_z,1.320296226,0.985230693,1.769313662,1.860340959,0.062837302,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group + hpv_group",NA,0.174574563
+M4_Age_stage_histology_HPV_known,SE6,158,31,se_z,1.058292966,0.7205392,1.554369285,0.288872048,0.772679294,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group + hpv_group",NA,0.869264206
+M4_Age_stage_histology_HPV_known,SE7,158,31,se_z,0.683085476,0.447353228,1.043036551,-1.764851691,0.077588694,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group + hpv_group",NA,0.174574563
+M4_Age_stage_histology_HPV_known,SE8,158,31,se_z,0.571977046,0.374587993,0.873380214,-2.586861716,0.009685445,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group + hpv_group",NA,0.043584504
+M4_Age_stage_histology_HPV_known,SE9,158,31,se_z,1.754912997,1.228706575,2.506472815,3.092437021,0.001985204,"Surv(OS_months, OS_event) ~ se_z + age_for_model + stage_for_model +      histology_group + hpv_group",NA,0.017866832

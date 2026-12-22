@@ -1,0 +1,32 @@
+A. Proportional-hazards diagnostics,,,
+term,chisq,df,p_value
+se_z,5.44239814855449,1,0.0196536673641578
+age10,0.000182558171530888,1,0.989219783416234
+stage_group,1.95039180249843,1,0.162544636533499
+histology_group,0.00877413163894393,1,0.925371035965435
+CPE_z,0.583910549438725,1,0.4447835796983
+GLOBAL,8.2916869676546,5,0.1408759799845
+,,,
+B. Survival-model variance inflation factors,,,
+term,VIF,,
+se_z,1.16721379357788,,
+age10,1.03473459079643,,
+stage_groupIII-IV,1.03267107977801,,
+histology_groupSquamous,1.13437322889626,,
+CPE_z,1.16446437215349,,
+,,,
+C. Histology-model variance inflation factors,,,
+term,VIF,,
+histology_groupSquamous,1.08815492339375,,
+age10,1.03420780761509,,
+stage_groupIII-IV,1.02894243021554,,
+CPE_z,1.0803101392017,,
+,,,
+D. Manuscript-ready interpretation summary,,,
+domain,conclusion,,
+Purity association,SE8 was moderately inversely correlated with CPE purity (Spearman rho = -0.292).,,
+Survival robustness,"After CPE adjustment, the SE8 hazard ratio was 0.642 (95% CI 0.472-0.874), with 8.4% attenuation of the SE8 coefficient.",,
+Histology robustness,The squamous-histology coefficient remained positive after CPE adjustment and was attenuated by 17.9%.,,
+Time dependence,The favourable association remained strongest at 1 year (HR 0.541) and attenuated over time; the interaction p-value was 0.0309.,,
+Collinearity,"The maximum VIF in the CPE-adjusted survival model was 1.17, indicating no important multicollinearity.",,
+Overall interpretation,"Tumour purity explains part, but not most, of the SE8-histology association and does not account for the favourable survival association.",,

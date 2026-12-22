@@ -1,0 +1,5 @@
+H. Proportional-hazards versus time-varying model comparison,,,,,,,
+Positive ΔAIC favours the time-varying model over the PH model.,,,,,,,
+,,,,,,,
+PH_log_likelihood,time_varying_log_likelihood,LRT_statistic,df,LRT_p_value,AIC_PH,AIC_time_varying,delta_AIC_PH_minus_time_varying
+-324.66442136892,-322.4155758851279,4.497690967584276,1,0.03394065481480199,657.32884273784,654.8311517702557,2.497690967584276

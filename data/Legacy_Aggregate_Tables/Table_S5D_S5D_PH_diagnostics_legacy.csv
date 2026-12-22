@@ -1,0 +1,9 @@
+D. Scaled Schoenfeld residual diagnostics,,,
+The SE8 term showed evidence of time dependence; the global test did not reach 0.05.,,,
+,,,
+term,chisq,df,p_value
+se_z,5.078404664482557,1,0.02422565071009141
+age10,0.008282490730850783,1,0.9274860830205839
+stage_group,2.242934748420189,1,0.1342260117351501
+histology_group,0.01557621761179304,1,0.9006781522498776
+GLOBAL,8.21110068623288,4,0.0841443003566594

@@ -1,0 +1,19 @@
+Exposure,SE,n,Comparison,Coefficient,95% CI lower,95% CI upper,CI excludes zero
+histology_group,SE2,279,Squamous vs Adenocarcinoma,0.203,0.0408,0.365,True
+histology_group,SE5,279,Squamous vs Adenocarcinoma,-0.28,-0.912,0.351,False
+histology_group,SE8,279,Squamous vs Adenocarcinoma,0.658,0.414,0.901,True
+hpv_group,SE2,158,HPV18 vs HPV16,-0.126,-0.343,0.0908,False
+hpv_group,SE2,158,Other non-16/18 HPV vs HPV16,-0.0681,-0.265,0.129,False
+hpv_group,SE5,158,HPV18 vs HPV16,0.409,-0.36,1.18,False
+hpv_group,SE5,158,Other non-16/18 HPV vs HPV16,0.398,-0.3,1.1,False
+hpv_group,SE8,158,HPV18 vs HPV16,-0.316,-0.607,-0.0243,True
+hpv_group,SE8,158,Other non-16/18 HPV vs HPV16,-0.117,-0.381,0.147,False
+hpv_integration,SE2,158,Non-integrated vs Integrated,0.166,-0.05,0.382,False
+hpv_integration,SE5,158,Non-integrated vs Integrated,-0.456,-1.23,0.315,False
+hpv_integration,SE8,158,Non-integrated vs Integrated,-0.136,-0.431,0.159,False
+molecular_subtype,SE2,167,Keratin-high Squamous vs Adenocarcinoma-rich,0.223,0.0332,0.412,True
+molecular_subtype,SE2,167,Keratin-low Squamous vs Adenocarcinoma-rich,0.232,0.0263,0.439,True
+molecular_subtype,SE5,167,Keratin-high Squamous vs Adenocarcinoma-rich,-0.48,-1.15,0.189,False
+molecular_subtype,SE5,167,Keratin-low Squamous vs Adenocarcinoma-rich,-0.147,-0.875,0.58,False
+molecular_subtype,SE8,167,Keratin-high Squamous vs Adenocarcinoma-rich,0.335,0.0571,0.613,True
+molecular_subtype,SE8,167,Keratin-low Squamous vs Adenocarcinoma-rich,0.575,0.272,0.877,True

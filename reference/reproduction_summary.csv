@@ -1,0 +1,13 @@
+Check,Result,Criterion
+Core original analysis scripts,17/17,Final exit codes zero
+Core quantification scripts,4/4,Final exit codes zero
+Core revised analysis and assembly scripts,16/16,Final exit codes zero
+TCGA source STAR files,304/304,Manifest size and MD5 verified
+CGCI source STAR files,196/196,Manifest size and MD5 verified
+TCGA derived abundance matrix,304 patients,Matching identifiers; maximum absolute fraction difference 0
+CGCI derived abundance matrix,118 patients,Matching identifiers; maximum absolute fraction difference 0
+Supplementary CSV tables,95/95,Identical MD5 to reference outputs
+TIFF figures,9/9,Identical MD5 to reference exports
+Main-figure quality checks,90/90,Passed
+Final assembly quality checks,462/462,Passed
+TCGA-CDR input,1/1,MD5 matched historical input record

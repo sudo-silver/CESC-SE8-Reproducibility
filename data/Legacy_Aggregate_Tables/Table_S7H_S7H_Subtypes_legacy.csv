@@ -1,0 +1,14 @@
+A. Molecular-subtype patient counts,,,,,,,,,,,
+molecular_subtype,n_patients,,,,,,,,,,
+Keratin-low Squamous,49,,,,,,,,,,
+Keratin-high Squamous,86,,,,,,,,,,
+Adenocarcinoma-rich,41,,,,,,,,,,
+,,,,,,,,,,,
+B. SE8 molecular-subtype associations before and after CPE adjustment,,,,,,,,,,,
+model,purity_measure,term,estimate,standard_error,CI_lower_95,CI_upper_95,p_value,n,coefficient_without_CPE,coefficient_with_CPE,absolute_coefficient_attenuation_percentage
+Same-sample subtype model without purity,None,molecular_subtype_finalKeratin-high Squamous,0.325525077711524,0.142390668243316,0.0464393679546235,0.604610787468424,0.0235497092468498,166,0.325525077711524,0.211746844823431,34.9522174107033
+CPE-adjusted subtype model,CPE,molecular_subtype_finalKeratin-high Squamous,0.211746844823431,0.14769310294024,-0.0777316369394389,0.501225326586301,0.153610682771681,166,0.325525077711524,0.211746844823431,34.9522174107033
+Same-sample subtype model without purity,None,molecular_subtype_finalKeratin-low Squamous,0.566686776361964,0.154389810897418,0.264082747003023,0.869290805720904,0.000328832181167027,166,0.566686776361964,0.434928391190215,23.250654623991
+CPE-adjusted subtype model,CPE,molecular_subtype_finalKeratin-low Squamous,0.434928391190215,0.161246020447816,0.118886191112495,0.750970591267934,0.00773971748142944,166,0.566686776361964,0.434928391190215,23.250654623991
+,,,,,,,,,,,
+Adenocarcinoma-rich was the reference group. Complete-case n = 166.,,,,,,,,,,,

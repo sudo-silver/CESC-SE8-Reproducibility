@@ -1,0 +1,18 @@
+A. CPE distribution by histology,,,,,,,,
+histology_group,n,CPE_mean,CPE_median,CPE_SD,,,,
+Adenocarcinoma,47,0.832504255319149,0.8459,0.0926115566021931,,,,
+Squamous,242,0.751155371900826,0.75955,0.111973487118585,,,,
+,,,,,,,,
+B. Adjusted histology association with CPE,,,,,,,,
+model,purity_measure,term,estimate,standard_error,CI_lower_95,CI_upper_95,p_value,n
+"CPE purity by histology, adjusted for age and stage",CPE,histology_groupSquamous,-0.0824254251132111,0.0176384647958478,-0.116996816113073,-0.0478540341133495,4.66590796172184e-06,277
+,,,,,,,,
+C. SE8 histology association before and after CPE adjustment,,,,,,,,
+model,purity_measure,term,estimate,standard_error,CI_lower_95,CI_upper_95,p_value,n
+Same-sample histology model without purity,None,histology_groupSquamous,0.670558949088001,0.121563707749,0.432294081899961,0.90882381627604,8.0424419975346e-08,277
+CPE-adjusted histology model,CPE,histology_groupSquamous,0.550363707613106,0.123698730619125,0.307914195599622,0.792813219626591,1.25776981271065e-05,277
+CPE-adjusted histology model,CPE,CPE_z,-0.16476174523089,0.0461470010416225,-0.25520986727247,-0.0743136231893096,0.00042135426491276,277
+,,,,,,,,
+D. Histology coefficient attenuation,,,,,,,,
+comparison,coefficient_before,coefficient_after,absolute_coefficient_attenuation_percentage,sign_preserved,,,,
+Squamous histology coefficient before versus after CPE adjustment,0.670558949088001,0.550363707613106,17.9246346109267,True,,,,
